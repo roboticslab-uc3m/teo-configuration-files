@@ -32,7 +32,7 @@
 
     <module>
         <name>openraveYarpPluginLoaderClient</name>
-        <parameters>--device rgbdSensor_nws_yarp --subdevice YarpOpenraveRGBDSensor --robotIndex 0 --depthSensorIndex 0</parameters>
+        <parameters>--device RGBDSensor_nws_yarp --subdevice YarpOpenraveRGBDSensor --robotIndex 0 --depthSensorIndex 0</parameters>
         <node>localhost</node>
     </module>
 
